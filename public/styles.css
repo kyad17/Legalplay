@@ -40,6 +40,16 @@ body:has(.home-tabs){padding-bottom:94px}
 body.auth-required{overflow:hidden}
 body.auth-required #app{visibility:hidden;pointer-events:none}
 body.auth-required .top .badge{visibility:hidden}
+body.guest-mode #createOnline,body.guest-mode .join-row,body.guest-mode #historyTab{display:none}
+body.guest-mode .home-tabs{grid-template-columns:repeat(4,minmax(0,1fr))}
+body.guest-mode .start-actions{grid-template-columns:1fr}
+.guest-only-note{display:none}
+body.guest-mode .guest-only-note{display:block;padding:10px 13px;border-radius:12px;background:#fff6dc;color:#725a28}
+.guest-entry{display:grid;gap:9px;margin-top:20px;padding:17px;border:1px solid #dfbf7480;border-radius:16px;background:#fff9e9;text-align:left}
+.guest-entry-title{margin:0;color:#142840;font-size:13px;font-weight:800}
+.guest-entry label{display:grid;gap:6px;color:#52647a;font-size:11px;font-weight:700}
+.guest-entry input{width:100%;padding:11px 12px;border:1px solid #d9cfb7;border-radius:10px;background:#fff;color:#142840;font:600 14px 'DM Sans',sans-serif}
+.guest-entry>small{color:#708094;font-size:10px;line-height:1.45}
 .login-gate{display:none}
 body.auth-required .login-gate{position:fixed;z-index:1200;inset:0;display:grid;place-items:center;overflow:auto;padding:24px 16px;background:radial-gradient(ellipse at 50% 8%,#284967,#142840 55%,#0d1d2e);background-image:radial-gradient(circle,#ffffff12 1px,transparent 1.5px),radial-gradient(ellipse at 50% 0,#294b68,#142840 62%,#0d1d2e);background-size:18px 18px,auto;color:#f8f3e7}
 .login-gate:before{content:'';position:fixed;inset:12px;border:1px solid #dfbf7466;border-radius:22px;pointer-events:none;box-shadow:inset 0 0 0 3px #142840,inset 0 0 0 4px #dfbf7440}

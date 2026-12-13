@@ -77,6 +77,6 @@ Para ver la IP local de la computadora anfitriona, ejecutar `ipconfig` en PowerS
 
 El nombre pedido al registrarse será el alias inicial. Desde **Cuenta → Tu alias de jugador** se puede guardar otro alias; si se borra, el juego vuelve a usar el nombre de la cuenta (o el nombre anterior a `@` del correo en cuentas antiguas). El acceso se realiza con el correo registrado y la contraseña. **Olvidé mi contraseña** envía un enlace al correo; para cambiar la clave, la URL de retorno debe estar permitida en Supabase.
 
-Iniciar sesión es obligatorio para entrar al prototipo. La clave pública se expone en el navegador por diseño y el acceso a las filas se limita con políticas RLS.
+El modo invitado permite jugar partidas locales sin cuenta; no habilita salas online ni guarda el historial. Iniciar sesión con Supabase habilita las salas online y el historial. La clave pública se expone en el navegador por diseño y el acceso a las filas se limita con políticas RLS.
 
 Audio files used by the prototype are stored in `public/audio/`. Background music is Kevin MacLeod's “Hall of the Mountain King”; sound levels are controlled in the app's gear menu and saved in the current browser.

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'legalplay-shell-v1';
+const CACHE_NAME = 'legalplay-shell-v2';
 const APP_SHELL = [
   '/',
   '/index.html',
@@ -38,13 +38,28 @@ self.addEventListener('fetch', event => {
     return;
   }
 
+  if (url.pathname === '/app.js' || url.pathname === '/styles.css' || url.pathname === '/question-bank.json') {
+    event.respondWith((async () => {
+      const cache = await caches.open(CACHE_NAME);
+      const cacheKey = `${url.origin}${url.pathname}`;
+      try {
+        const response = await fetch(request);
+        if (response.ok) await cache.put(cacheKey, response.clone());
+        return response;
+      } catch {
+        return (await cache.match(cacheKey)) || Response.error();
+      }
+    })());
+    return;
+  }
+
   event.respondWith((async () => {
     const cache = await caches.open(CACHE_NAME);
     const cacheKey = `${url.origin}${url.pathname}`;
     const cached = await cache.match(cacheKey);
     if (cached) return cached;
     const response = await fetch(request);
-    if (response.ok && (url.pathname.startsWith('/images/') || url.pathname === '/styles.css' || url.pathname === '/app.js')) {
+    if (response.ok && url.pathname.startsWith('/images/')) {
       await cache.put(cacheKey, response.clone());
     }
     return response;

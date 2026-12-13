@@ -12,14 +12,14 @@
   <link rel="icon" href="/images/legalplay-icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/images/legalplay-icon-192.png">
   <title>LegalPlay · El camino de la justicia</title>
-  <link rel="stylesheet" href="/styles.css?v=pwa-1">
+  <link rel="stylesheet" href="/styles.css?v=guest-mode-1">
 </head>
 <body class="auth-required">
   <header class="top"><a class="brand" href="/"><span class="brand-mark">⚖</span><span><b>LEGALPLAY</b><small>EL CAMINO DE LA JUSTICIA</small></span></a><button class="settings-button" id="settingsButton" aria-label="Abrir configuración de sonido" title="Configuración"><span aria-hidden="true">⚙</span></button></header>
   <main id="app">
     <nav class="home-tabs" aria-label="Secciones principales">
       <button class="home-tab home-tab-play selected" data-home-tab="play" aria-current="page"><span>⚖</span><small>Jugar</small></button>
-      <button class="home-tab" data-home-tab="history"><span>▤</span><small>Historial</small></button>
+      <button class="home-tab" id="historyTab" data-home-tab="history"><span>▤</span><small>Historial</small></button>
       <button class="home-tab" data-home-tab="characters"><span>♙</span><small>Personajes</small></button>
       <button class="home-tab" data-home-tab="guide"><span>✦</span><small>Guía</small></button>
       <button class="home-tab" data-home-tab="account"><span>◎</span><small>Cuenta</small></button>
@@ -33,6 +33,7 @@
           <div class="mode-grid" id="modeGrid"></div>
           <div class="start-actions"><button class="button primary" id="createLocal">Jugar en este dispositivo</button><button class="button gold" id="createOnline">Crear sala en línea</button></div>
           <div class="join-row"><label>Código de sala<input id="roomCode" maxlength="6" placeholder="Ej. A4B7XZ" autocomplete="off"></label><button class="button secondary" id="joinOnline">Unirme a una sala</button></div>
+          <p class="small muted guest-only-note">Modo invitado: partidas locales solamente. Las partidas no se guardan en el historial.</p>
           <p class="small muted">60 tarjetas de opción múltiple · 20 segundos por respuesta · Derecho boliviano · 2–6 participantes</p>
         </section>
       </section>
@@ -51,6 +52,6 @@
   <div id="soundSettingsModal" class="sound-settings-modal" aria-hidden="true"></div>
   <script src="/socket.io/socket.io.js"></script>
   <script src="/supabase-config.js"></script>
-  <script src="/app.js?v=pwa-1" type="module"></script>
+  <script src="/app.js?v=guest-mode-1" type="module"></script>
 </body>
 </html>
