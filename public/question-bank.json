@@ -1,0 +1,1982 @@
+[
+  {
+    "id": "E-01",
+    "title": "El deudor astuto",
+    "subject": "Civil",
+    "source": "CC, art. 1446",
+    "category": "expediente",
+    "difficulty": "Intermedio",
+    "interactionType": "multiple_choice",
+    "options": [
+      {
+        "key": "A",
+        "text": "Acción de cumplimiento"
+      },
+      {
+        "key": "B",
+        "text": "Acción pauliana"
+      },
+      {
+        "key": "C",
+        "text": "Acción reivindicatoria"
+      },
+      {
+        "key": "D",
+        "text": "Acción negatoria"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "Acción pauliana. Permite declarar ineficaz el acto de disposición respecto del acreedor perjudicado.",
+    "hintOrRule": "Piensa en la protección del crédito frente al fraude patrimonial.",
+    "timeSeconds": 20,
+    "basePoints": 1,
+    "prompt": "Un deudor dispone fraudulentamente de sus bienes para perjudicar a su acreedor. Si concurren los requisitos legales, ¿qué acción permite impugnar ese acto frente al acreedor?"
+  },
+  {
+    "id": "E-02",
+    "title": "El crédito olvidado",
+    "subject": "Civil",
+    "source": "CC, art. 1445",
+    "category": "expediente",
+    "difficulty": "Intermedio",
+    "interactionType": "multiple_choice",
+    "options": [
+      {
+        "key": "A",
+        "text": "Acción reivindicatoria"
+      },
+      {
+        "key": "B",
+        "text": "Acción oblicua"
+      },
+      {
+        "key": "C",
+        "text": "Acción pauliana"
+      },
+      {
+        "key": "D",
+        "text": "Acción negatoria"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "Acción oblicua. El acreedor ejerce un derecho patrimonial del deudor negligente que no sea exclusivamente personal.",
+    "hintOrRule": "Aquí no se impugna una transferencia fraudulenta, sino una omisión.",
+    "timeSeconds": 20,
+    "basePoints": 1,
+    "prompt": "Un deudor deja de ejercer un derecho patrimonial que podría aumentar sus bienes. Su acreedor pretende ejercerlo judicialmente para conservar su garantía, cuando la ley lo permite. ¿Qué acción corresponde?"
+  },
+  {
+    "id": "E-03",
+    "title": "La bicicleta perdida",
+    "subject": "Civil",
+    "source": "CC, art. 1453",
+    "category": "expediente",
+    "difficulty": "Intermedio",
+    "interactionType": "multiple_choice",
+    "options": [
+      {
+        "key": "A",
+        "text": "Acción reivindicatoria"
+      },
+      {
+        "key": "B",
+        "text": "Acción oblicua"
+      },
+      {
+        "key": "C",
+        "text": "Acción negatoria"
+      },
+      {
+        "key": "D",
+        "text": "Acción pauliana"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "Acción reivindicatoria. La reivindicación busca recuperar la cosa de quien la posee o detenta.",
+    "hintOrRule": "Distingue la recuperación de la cosa de la protección del crédito.",
+    "timeSeconds": 20,
+    "basePoints": 1,
+    "prompt": "Una propietaria perdió la posesión de su bicicleta. Otra persona la detenta sin un derecho oponible y la dueña acredita su propiedad. ¿Qué acción busca recuperarla?"
+  },
+  {
+    "id": "E-04",
+    "title": "Fuera de la ley",
+    "subject": "Constitucional",
+    "source": "CPE, art. 125",
+    "category": "expediente",
+    "difficulty": "Intermedio",
+    "interactionType": "multiple_choice",
+    "options": [
+      {
+        "key": "A",
+        "text": "Acción popular"
+      },
+      {
+        "key": "B",
+        "text": "Acción de cumplimiento"
+      },
+      {
+        "key": "C",
+        "text": "Acción de protección de privacidad"
+      },
+      {
+        "key": "D",
+        "text": "Acción de libertad"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "Acción de libertad. La acción de libertad protege, entre otros bienes, la libertad personal frente a privaciones ilegales.",
+    "hintOrRule": "Identifica el derecho directamente afectado.",
+    "timeSeconds": 20,
+    "basePoints": 1,
+    "prompt": "Una persona sufre una privación ilegal de libertad y busca que una autoridad judicial la restituya. ¿Qué acción de defensa corresponde estudiar?"
+  },
+  {
+    "id": "E-05",
+    "title": "El registro equivocado",
+    "subject": "Constitucional",
+    "source": "CPE, art. 130",
+    "category": "expediente",
+    "difficulty": "Intermedio",
+    "interactionType": "multiple_choice",
+    "options": [
+      {
+        "key": "A",
+        "text": "Acción de inconstitucionalidad"
+      },
+      {
+        "key": "B",
+        "text": "Acción de libertad"
+      },
+      {
+        "key": "C",
+        "text": "Acción popular"
+      },
+      {
+        "key": "D",
+        "text": "Acción de protección de privacidad"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "Acción de protección de privacidad. Esta acción protege el acceso y la rectificación de datos personales en los supuestos constitucionales.",
+    "hintOrRule": "El problema se refiere al control de datos personales.",
+    "timeSeconds": 20,
+    "basePoints": 1,
+    "prompt": "Una base de datos privada contiene información personal errónea de una estudiante. Se le impide conocerla y rectificarla. ¿Qué acción constitucional se relaciona directamente con esa situación?"
+  },
+  {
+    "id": "E-06",
+    "title": "El río de todos",
+    "subject": "Constitucional",
+    "source": "CPE, art. 135",
+    "category": "expediente",
+    "difficulty": "Intermedio",
+    "interactionType": "multiple_choice",
+    "options": [
+      {
+        "key": "A",
+        "text": "Acción de libertad"
+      },
+      {
+        "key": "B",
+        "text": "Acción popular"
+      },
+      {
+        "key": "C",
+        "text": "Acción de inconstitucionalidad"
+      },
+      {
+        "key": "D",
+        "text": "Acción de protección de privacidad"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "Acción popular. La acción popular tutela derechos e intereses colectivos, entre ellos el medio ambiente.",
+    "hintOrRule": "Diferencia intereses individuales de colectivos.",
+    "timeSeconds": 20,
+    "basePoints": 1,
+    "prompt": "Un acto amenaza el medio ambiente de toda una comunidad. ¿Qué acción constitucional se diseñó específicamente para proteger derechos e intereses colectivos como ese?"
+  },
+  {
+    "id": "E-07",
+    "title": "La orden olvidada",
+    "subject": "Constitucional",
+    "source": "CPE, art. 134",
+    "category": "expediente",
+    "difficulty": "Avanzado",
+    "interactionType": "multiple_choice",
+    "options": [
+      {
+        "key": "A",
+        "text": "Acción de inconstitucionalidad"
+      },
+      {
+        "key": "B",
+        "text": "Acción de protección de privacidad"
+      },
+      {
+        "key": "C",
+        "text": "Acción de cumplimiento"
+      },
+      {
+        "key": "D",
+        "text": "Acción de libertad"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "Acción de cumplimiento. La acción de cumplimiento responde a la omisión de ejecutar disposiciones constitucionales o legales.",
+    "hintOrRule": "El problema es la inejecución de un deber normativo.",
+    "timeSeconds": 20,
+    "basePoints": 1,
+    "prompt": "Un servidor público omite ejecutar un deber constitucional o legal concreto. Si se cumplen los requisitos de procedencia, ¿qué acción busca garantizar que se ejecute ese deber?"
+  },
+  {
+    "id": "E-08",
+    "title": "La firma bajo presión",
+    "subject": "Civil",
+    "source": "CC, art. 554.4",
+    "category": "expediente",
+    "difficulty": "Intermedio",
+    "interactionType": "multiple_choice",
+    "options": [
+      {
+        "key": "A",
+        "text": "Resolución por incumplimiento"
+      },
+      {
+        "key": "B",
+        "text": "Rescisión por lesión"
+      },
+      {
+        "key": "C",
+        "text": "Revocación por ingratitud"
+      },
+      {
+        "key": "D",
+        "text": "Anulabilidad"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "Anulabilidad. La violencia constituye una causal de anulabilidad del contrato.",
+    "hintOrRule": "Identifica el defecto de la voluntad al contratar.",
+    "timeSeconds": 20,
+    "basePoints": 1,
+    "prompt": "Una persona celebra un contrato porque la otra parte la amenaza y esa violencia vicia su consentimiento. ¿Qué consecuencia jurídica corresponde examinar?"
+  },
+  {
+    "id": "E-09",
+    "title": "El plan interrumpido",
+    "subject": "Penal",
+    "source": "CP, art. 8",
+    "category": "expediente",
+    "difficulty": "Intermedio",
+    "interactionType": "multiple_choice",
+    "options": [
+      {
+        "key": "A",
+        "text": "Acto preparatorio"
+      },
+      {
+        "key": "B",
+        "text": "Delito consumado"
+      },
+      {
+        "key": "C",
+        "text": "Tentativa"
+      },
+      {
+        "key": "D",
+        "text": "Desistimiento voluntario"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "Tentativa. La ejecución comienza, pero la consumación no ocurre por una causa externa.",
+    "hintOrRule": "Ubica la conducta en el camino hacia la consumación.",
+    "timeSeconds": 20,
+    "basePoints": 1,
+    "prompt": "Una persona inicia actos idóneos e inequívocos de ejecución de un delito, pero no lo consuma por causas ajenas a su voluntad. ¿Qué figura corresponde?"
+  },
+  {
+    "id": "E-10",
+    "title": "La reacción necesaria",
+    "subject": "Penal",
+    "source": "CP, art. 11.I.1",
+    "category": "expediente",
+    "difficulty": "Intermedio",
+    "interactionType": "multiple_choice",
+    "options": [
+      {
+        "key": "A",
+        "text": "Desistimiento"
+      },
+      {
+        "key": "B",
+        "text": "Error de tipo"
+      },
+      {
+        "key": "C",
+        "text": "Legítima defensa"
+      },
+      {
+        "key": "D",
+        "text": "Estado de necesidad"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "Legítima defensa. La legítima defensa permite rechazar una agresión actual e injusta, incluso contra derechos ajenos.",
+    "hintOrRule": "Busca la causa vinculada a una agresión actual.",
+    "timeSeconds": 20,
+    "basePoints": 1,
+    "prompt": "Una persona rechaza una agresión injusta y actual contra otra, con defensa racionalmente necesaria y sin evidente desproporción. ¿Qué causa de justificación describe el caso?"
+  },
+  {
+    "id": "E-11",
+    "title": "La decisión consciente",
+    "subject": "Penal",
+    "source": "CP, art. 14",
+    "category": "expediente",
+    "difficulty": "Intermedio",
+    "interactionType": "multiple_choice",
+    "options": [
+      {
+        "key": "A",
+        "text": "Culpa inconsciente"
+      },
+      {
+        "key": "B",
+        "text": "Dolo"
+      },
+      {
+        "key": "C",
+        "text": "Error invencible de tipo"
+      },
+      {
+        "key": "D",
+        "text": "Caso fortuito"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "Dolo. El dolo supone conocimiento y voluntad de realizar el hecho típico.",
+    "hintOrRule": "Distingue voluntad de mera falta de cuidado.",
+    "timeSeconds": 20,
+    "basePoints": 1,
+    "prompt": "Un sujeto realiza voluntariamente una conducta típica con conocimiento de sus elementos. ¿Qué forma de actuación subjetiva describe el Código Penal en ese supuesto?"
+  },
+  {
+    "id": "E-12",
+    "title": "La ayuda decisiva",
+    "subject": "Penal",
+    "source": "CP, art. 23",
+    "category": "expediente",
+    "difficulty": "Intermedio",
+    "interactionType": "multiple_choice",
+    "options": [
+      {
+        "key": "A",
+        "text": "Coautoría por aporte indispensable"
+      },
+      {
+        "key": "B",
+        "text": "Autoría mediata"
+      },
+      {
+        "key": "C",
+        "text": "Complicidad"
+      },
+      {
+        "key": "D",
+        "text": "Autoría directa"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "Complicidad. La cooperación dolosa no indispensable encaja en la complicidad.",
+    "hintOrRule": "Valora si la ayuda era imprescindible.",
+    "timeSeconds": 20,
+    "basePoints": 1,
+    "prompt": "Un tercero facilita dolosamente la ejecución de un hecho antijurídico doloso, pero este se habría cometido incluso sin su colaboración. ¿Qué forma de participación describe el supuesto?"
+  },
+  {
+    "id": "E-13",
+    "title": "La deuda heredada",
+    "subject": "Sucesorio",
+    "source": "CC, art. 1041",
+    "category": "expediente",
+    "difficulty": "Intermedio",
+    "interactionType": "multiple_choice",
+    "options": [
+      {
+        "key": "A",
+        "text": "Aceptación pura y simple"
+      },
+      {
+        "key": "B",
+        "text": "Desheredación"
+      },
+      {
+        "key": "C",
+        "text": "Renuncia a la herencia"
+      },
+      {
+        "key": "D",
+        "text": "Aceptación con beneficio de inventario"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "Aceptación con beneficio de inventario. El beneficio de inventario separa los patrimonios y limita el pago de deudas a los bienes hereditarios.",
+    "hintOrRule": "Diferencia aceptar con protección de rechazar la herencia.",
+    "timeSeconds": 20,
+    "basePoints": 1,
+    "prompt": "Una persona desea aceptar una herencia evitando responder por sus deudas más allá del valor de los bienes hereditarios, cumpliendo las formalidades legales. ¿Qué modalidad debe estudiar?"
+  },
+  {
+    "id": "E-14",
+    "title": "El acuerdo incumplido",
+    "subject": "Civil",
+    "source": "CC, art. 568",
+    "category": "expediente",
+    "difficulty": "Avanzado",
+    "interactionType": "multiple_choice",
+    "options": [
+      {
+        "key": "A",
+        "text": "Resolución por incumplimiento"
+      },
+      {
+        "key": "B",
+        "text": "Anulabilidad por error"
+      },
+      {
+        "key": "C",
+        "text": "Nulidad por falta de objeto"
+      },
+      {
+        "key": "D",
+        "text": "Revocación por ingratitud"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "Resolución por incumplimiento. La resolución por incumplimiento es una opción de la parte cumplidora en contratos recíprocos.",
+    "hintOrRule": "El defecto surge después de la celebración del contrato.",
+    "timeSeconds": 20,
+    "basePoints": 1,
+    "prompt": "En un contrato con prestaciones recíprocas, una parte cumple y la otra incumple voluntariamente. La primera busca extinguir el contrato por ese incumplimiento. ¿Qué institución corresponde?"
+  },
+  {
+    "id": "E-15",
+    "title": "La puerta cerrada",
+    "subject": "Constitucional",
+    "source": "CPE, arts. 128-129",
+    "category": "expediente",
+    "difficulty": "Intermedio",
+    "interactionType": "multiple_choice",
+    "options": [
+      {
+        "key": "A",
+        "text": "Acción de libertad"
+      },
+      {
+        "key": "B",
+        "text": "Acción popular"
+      },
+      {
+        "key": "C",
+        "text": "Amparo constitucional"
+      },
+      {
+        "key": "D",
+        "text": "Acción de inconstitucionalidad"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "Amparo constitucional. El amparo tutela derechos ante actos u omisiones ilegales en los supuestos previstos por la Constitución.",
+    "hintOrRule": "Considera la protección subsidiaria de derechos.",
+    "timeSeconds": 20,
+    "basePoints": 1,
+    "prompt": "Un particular restringe ilegalmente un derecho constitucional que no está protegido por otra acción específica. No existe otro medio de protección inmediata. ¿Qué acción corresponde estudiar?"
+  },
+  {
+    "id": "M-01",
+    "title": "Derecho en dos sentidos",
+    "subject": "Teoría general",
+    "source": "Doctrina: teoría general del Derecho",
+    "category": "mente",
+    "difficulty": "Intermedio",
+    "interactionType": "multiple_choice",
+    "options": [
+      {
+        "key": "A",
+        "text": "Derecho adquirido"
+      },
+      {
+        "key": "B",
+        "text": "Derecho potestativo"
+      },
+      {
+        "key": "C",
+        "text": "Derecho objetivo"
+      },
+      {
+        "key": "D",
+        "text": "Derecho subjetivo"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "Derecho objetivo. El derecho objetivo designa el orden normativo; el subjetivo, una facultad o posición jurídica.",
+    "hintOrRule": "Distingue norma de facultad individual.",
+    "timeSeconds": 20,
+    "basePoints": 1,
+    "prompt": "¿Cómo se denomina al conjunto de normas jurídicas, a diferencia de las facultades que estas reconocen a una persona?"
+  },
+  {
+    "id": "M-02",
+    "title": "La norma superior",
+    "subject": "Constitucional",
+    "source": "CPE, art. 410.II",
+    "category": "mente",
+    "difficulty": "Intermedio",
+    "interactionType": "multiple_choice",
+    "options": [
+      {
+        "key": "A",
+        "text": "Autonomía de la voluntad"
+      },
+      {
+        "key": "B",
+        "text": "Especialidad contractual"
+      },
+      {
+        "key": "C",
+        "text": "Preclusión procesal"
+      },
+      {
+        "key": "D",
+        "text": "Supremacía constitucional"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "Supremacía constitucional. La Constitución ocupa la posición superior del ordenamiento jurídico interno.",
+    "hintOrRule": "Piensa en la jerarquía normativa.",
+    "timeSeconds": 20,
+    "basePoints": 1,
+    "prompt": "¿Qué principio explica que las normas inferiores deban adecuarse a la Constitución boliviana?"
+  },
+  {
+    "id": "M-03",
+    "title": "Inocente hasta que se pruebe",
+    "subject": "Constitucional",
+    "source": "CPE, art. 116.I",
+    "category": "mente",
+    "difficulty": "Intermedio",
+    "interactionType": "multiple_choice",
+    "options": [
+      {
+        "key": "A",
+        "text": "Principio dispositivo"
+      },
+      {
+        "key": "B",
+        "text": "Presunción de inocencia"
+      },
+      {
+        "key": "C",
+        "text": "Principio de concentración"
+      },
+      {
+        "key": "D",
+        "text": "Cosa juzgada"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "Presunción de inocencia. La responsabilidad penal no se presupone por el solo hecho de una acusación.",
+    "hintOrRule": "Distingue acusación de responsabilidad demostrada.",
+    "timeSeconds": 20,
+    "basePoints": 1,
+    "prompt": "¿Qué garantía impide tratar como culpable a una persona antes de establecer legalmente su responsabilidad penal?"
+  },
+  {
+    "id": "M-04",
+    "title": "El arquitecto del poder",
+    "subject": "Filosofía",
+    "source": "Montesquieu, El espíritu de las leyes, libro XI, cap. VI",
+    "category": "mente",
+    "difficulty": "Intermedio",
+    "interactionType": "multiple_choice",
+    "options": [
+      {
+        "key": "A",
+        "text": "Montesquieu"
+      },
+      {
+        "key": "B",
+        "text": "Jean-Jacques Rousseau"
+      },
+      {
+        "key": "C",
+        "text": "Nicolás Maquiavelo"
+      },
+      {
+        "key": "D",
+        "text": "Hans Kelsen"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "Montesquieu. Montesquieu defendió la separación de funciones públicas para limitar abusos del poder.",
+    "hintOrRule": "Relaciona la obra con los límites al poder.",
+    "timeSeconds": 20,
+    "basePoints": 1,
+    "prompt": "¿Qué autor desarrolló en El espíritu de las leyes la separación de poderes como garantía de libertad?"
+  },
+  {
+    "id": "M-05",
+    "title": "El pacto colectivo",
+    "subject": "Filosofía",
+    "source": "Rousseau, El contrato social, libro II",
+    "category": "mente",
+    "difficulty": "Intermedio",
+    "interactionType": "multiple_choice",
+    "options": [
+      {
+        "key": "A",
+        "text": "Montesquieu"
+      },
+      {
+        "key": "B",
+        "text": "Nicolás Maquiavelo"
+      },
+      {
+        "key": "C",
+        "text": "Aristóteles"
+      },
+      {
+        "key": "D",
+        "text": "Jean-Jacques Rousseau"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "Jean-Jacques Rousseau. Rousseau vincula la voluntad general con el interés común y la legitimidad política.",
+    "hintOrRule": "Busca al autor que estudia la soberanía del pueblo.",
+    "timeSeconds": 20,
+    "basePoints": 1,
+    "prompt": "¿Qué pensador desarrolló la noción de voluntad general en El contrato social?"
+  },
+  {
+    "id": "M-06",
+    "title": "El príncipe",
+    "subject": "Filosofía",
+    "source": "Maquiavelo, El príncipe",
+    "category": "mente",
+    "difficulty": "Intermedio",
+    "interactionType": "multiple_choice",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nicolás Maquiavelo"
+      },
+      {
+        "key": "B",
+        "text": "Hans Kelsen"
+      },
+      {
+        "key": "C",
+        "text": "Jean-Jacques Rousseau"
+      },
+      {
+        "key": "D",
+        "text": "Montesquieu"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "Nicolás Maquiavelo. Maquiavelo examinó la acción política y las condiciones de conservación del poder.",
+    "hintOrRule": "Relaciona la obra con el pensamiento político del Renacimiento.",
+    "timeSeconds": 20,
+    "basePoints": 1,
+    "prompt": "¿Quién escribió El príncipe, obra renacentista sobre el ejercicio y conservación del poder político?"
+  },
+  {
+    "id": "M-07",
+    "title": "La teoría pura",
+    "subject": "Filosofía",
+    "source": "Kelsen, Teoría pura del derecho",
+    "category": "mente",
+    "difficulty": "Intermedio",
+    "interactionType": "multiple_choice",
+    "options": [
+      {
+        "key": "A",
+        "text": "Aristóteles"
+      },
+      {
+        "key": "B",
+        "text": "Jean-Jacques Rousseau"
+      },
+      {
+        "key": "C",
+        "text": "Sócrates"
+      },
+      {
+        "key": "D",
+        "text": "Hans Kelsen"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "Hans Kelsen. Kelsen buscó estudiar el Derecho como orden normativo desde una metodología propia.",
+    "hintOrRule": "Identifica al autor del normativismo jurídico.",
+    "timeSeconds": 20,
+    "basePoints": 1,
+    "prompt": "¿Qué jurista propuso una teoría del Derecho centrada en su dimensión normativa y metodológicamente diferenciada de la moral y la sociología?"
+  },
+  {
+    "id": "M-08",
+    "title": "La palabra empeñada",
+    "subject": "Civil",
+    "source": "CC, art. 519",
+    "category": "mente",
+    "difficulty": "Intermedio",
+    "interactionType": "multiple_choice",
+    "options": [
+      {
+        "key": "A",
+        "text": "Iura novit curia"
+      },
+      {
+        "key": "B",
+        "text": "In dubio pro reo"
+      },
+      {
+        "key": "C",
+        "text": "Pacta sunt servanda"
+      },
+      {
+        "key": "D",
+        "text": "Non bis in idem"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "Pacta sunt servanda. Los acuerdos válidos obligan a las partes dentro de los límites legales.",
+    "hintOrRule": "Relaciona el principio con el cumplimiento de acuerdos.",
+    "timeSeconds": 20,
+    "basePoints": 1,
+    "prompt": "¿Qué principio expresa la fuerza obligatoria de los contratos válidamente celebrados?"
+  },
+  {
+    "id": "M-09",
+    "title": "Cuatro órganos",
+    "subject": "Constitucional",
+    "source": "CPE, art. 12.I",
+    "category": "mente",
+    "difficulty": "Avanzado",
+    "interactionType": "multiple_choice",
+    "options": [
+      {
+        "key": "A",
+        "text": "Legislativo, Ejecutivo, Judicial y Constitucional"
+      },
+      {
+        "key": "B",
+        "text": "Legislativo, Ejecutivo, Judicial y Electoral"
+      },
+      {
+        "key": "C",
+        "text": "Judicial, Ejecutivo, Municipal y Departamental"
+      },
+      {
+        "key": "D",
+        "text": "Legislativo, Ejecutivo, Electoral y Municipal"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "Legislativo, Ejecutivo, Judicial y Electoral. La organización constitucional distingue cuatro órganos, incluido el Electoral.",
+    "hintOrRule": "No confundas órganos del Estado con niveles territoriales.",
+    "timeSeconds": 20,
+    "basePoints": 1,
+    "prompt": "¿Cuáles son los órganos del poder público según la Constitución boliviana?"
+  },
+  {
+    "id": "M-10",
+    "title": "La ley antes del delito",
+    "subject": "Penal",
+    "source": "CPE, art. 116.II",
+    "category": "mente",
+    "difficulty": "Intermedio",
+    "interactionType": "multiple_choice",
+    "options": [
+      {
+        "key": "A",
+        "text": "Oportunidad procesal"
+      },
+      {
+        "key": "B",
+        "text": "Concentración"
+      },
+      {
+        "key": "C",
+        "text": "Legalidad penal"
+      },
+      {
+        "key": "D",
+        "text": "Celeridad"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "Legalidad penal. La sanción debe fundarse en ley anterior al hecho punible.",
+    "hintOrRule": "Piensa en la exigencia de ley previa.",
+    "timeSeconds": 20,
+    "basePoints": 1,
+    "prompt": "¿Qué principio expresa que no se puede imponer una sanción penal sin una ley anterior que la establezca?"
+  },
+  {
+    "id": "M-11",
+    "title": "Poder sobre una cosa",
+    "subject": "Civil",
+    "source": "CC, libro II; doctrina civil",
+    "category": "mente",
+    "difficulty": "Intermedio",
+    "interactionType": "multiple_choice",
+    "options": [
+      {
+        "key": "A",
+        "text": "Derechos de crédito"
+      },
+      {
+        "key": "B",
+        "text": "Derechos políticos"
+      },
+      {
+        "key": "C",
+        "text": "Derechos sucesorios expectaticios"
+      },
+      {
+        "key": "D",
+        "text": "Derechos reales"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "Derechos reales. Los derechos reales recaen directamente sobre bienes; el crédito vincula acreedor y deudor.",
+    "hintOrRule": "Distingue la relación con un bien de la obligación personal.",
+    "timeSeconds": 20,
+    "basePoints": 1,
+    "prompt": "¿Qué categoría de derechos permite ejercer un poder jurídico directo sobre una cosa, como ocurre con la propiedad?"
+  },
+  {
+    "id": "M-12",
+    "title": "El inicio de la sucesión",
+    "subject": "Sucesorio",
+    "source": "CC, art. 1000",
+    "category": "mente",
+    "difficulty": "Intermedio",
+    "interactionType": "multiple_choice",
+    "options": [
+      {
+        "key": "A",
+        "text": "La inscripción de los bienes"
+      },
+      {
+        "key": "B",
+        "text": "La partición de la herencia"
+      },
+      {
+        "key": "C",
+        "text": "La muerte real o presunta del causante"
+      },
+      {
+        "key": "D",
+        "text": "La aceptación de todos los herederos"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "La muerte real o presunta del causante. La apertura ocurre con la muerte, no con la aceptación o distribución de bienes.",
+    "hintOrRule": "Separa el inicio de la sucesión de sus actos posteriores.",
+    "timeSeconds": 20,
+    "basePoints": 1,
+    "prompt": "¿Qué hecho determina la apertura de la sucesión según el Código Civil boliviano?"
+  },
+  {
+    "id": "M-13",
+    "title": "La obligación bilateral",
+    "subject": "Civil",
+    "source": "CC, libro III; doctrina de obligaciones",
+    "category": "mente",
+    "difficulty": "Intermedio",
+    "interactionType": "multiple_choice",
+    "options": [
+      {
+        "key": "A",
+        "text": "Derecho real"
+      },
+      {
+        "key": "B",
+        "text": "Obligación jurídica"
+      },
+      {
+        "key": "C",
+        "text": "Usucapión"
+      },
+      {
+        "key": "D",
+        "text": "Posesión"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "Obligación jurídica. La obligación vincula a las partes mediante una prestación exigible.",
+    "hintOrRule": "Piensa en un vínculo entre acreedor y deudor.",
+    "timeSeconds": 20,
+    "basePoints": 1,
+    "prompt": "¿Qué concepto describe la relación en la que un acreedor puede exigir del deudor una prestación jurídicamente debida?"
+  },
+  {
+    "id": "M-14",
+    "title": "La misma causa",
+    "subject": "Constitucional",
+    "source": "CPE, art. 117.II",
+    "category": "mente",
+    "difficulty": "Intermedio",
+    "interactionType": "multiple_choice",
+    "options": [
+      {
+        "key": "A",
+        "text": "Iura novit curia"
+      },
+      {
+        "key": "B",
+        "text": "Favor debitoris"
+      },
+      {
+        "key": "C",
+        "text": "Pacta sunt servanda"
+      },
+      {
+        "key": "D",
+        "text": "Non bis in idem"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "Non bis in idem. La garantía evita la duplicidad de persecución o condena por el mismo hecho.",
+    "hintOrRule": "Busca el principio relacionado con repetir un proceso.",
+    "timeSeconds": 20,
+    "basePoints": 1,
+    "prompt": "¿Qué garantía impide procesar o condenar más de una vez por el mismo hecho, en los términos constitucionales?"
+  },
+  {
+    "id": "M-15",
+    "title": "El arte de preguntar",
+    "subject": "Filosofía",
+    "source": "Platón, diálogos socráticos, especialmente Eutifrón",
+    "category": "mente",
+    "difficulty": "Intermedio",
+    "interactionType": "multiple_choice",
+    "options": [
+      {
+        "key": "A",
+        "text": "Montesquieu"
+      },
+      {
+        "key": "B",
+        "text": "Nicolás Maquiavelo"
+      },
+      {
+        "key": "C",
+        "text": "Hans Kelsen"
+      },
+      {
+        "key": "D",
+        "text": "Sócrates"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "Sócrates. El método socrático utiliza el diálogo crítico para examinar afirmaciones y sus fundamentos.",
+    "hintOrRule": "Piensa en la tradición filosófica ateniense.",
+    "timeSeconds": 20,
+    "basePoints": 1,
+    "prompt": "¿Con qué pensador se asocia el método de diálogo que examina creencias mediante preguntas y contraejemplos?"
+  },
+  {
+    "id": "D-01",
+    "title": "Tres pistas: la justicia",
+    "subject": "Filosofía",
+    "source": "Aristóteles, Ética a Nicómaco, libro V",
+    "category": "desafio",
+    "difficulty": "Intermedio",
+    "interactionType": "multiple_choice",
+    "options": [
+      {
+        "key": "A",
+        "text": "Rousseau"
+      },
+      {
+        "key": "B",
+        "text": "Maquiavelo"
+      },
+      {
+        "key": "C",
+        "text": "Aristóteles"
+      },
+      {
+        "key": "D",
+        "text": "Sócrates"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "Aristóteles. Aristóteles diferencia formas de justicia particular en su análisis ético.",
+    "hintOrRule": "Relaciona la obra con la filosofía griega clásica.",
+    "timeSeconds": 20,
+    "basePoints": 1,
+    "prompt": "Ética a Nicómaco, justicia distributiva y justicia correctiva. ¿A qué filósofo corresponden estas pistas?"
+  },
+  {
+    "id": "D-02",
+    "title": "Detecta el error",
+    "subject": "Teoría general",
+    "source": "Doctrina: Derecho y moral; CPE, art. 116.II",
+    "category": "desafio",
+    "difficulty": "Intermedio",
+    "interactionType": "multiple_choice",
+    "options": [
+      {
+        "key": "A",
+        "text": "Una norma jurídica puede imponer consecuencias legales"
+      },
+      {
+        "key": "B",
+        "text": "El Derecho regula conductas mediante normas"
+      },
+      {
+        "key": "C",
+        "text": "No todo deber moral es jurídicamente exigible"
+      },
+      {
+        "key": "D",
+        "text": "Toda conducta inmoral es necesariamente un delito"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "Toda conducta inmoral es necesariamente un delito. La desaprobación moral no convierte por sí misma una conducta en delito.",
+    "hintOrRule": "Distingue valoración moral de tipificación legal.",
+    "timeSeconds": 20,
+    "basePoints": 1,
+    "prompt": "¿Cuál de las siguientes afirmaciones confunde una norma jurídica con una norma moral?"
+  },
+  {
+    "id": "D-03",
+    "title": "Encuentra la diferencia",
+    "subject": "Penal",
+    "source": "CP, arts. 14-15",
+    "category": "desafio",
+    "difficulty": "Intermedio",
+    "interactionType": "multiple_choice",
+    "options": [
+      {
+        "key": "A",
+        "text": "La culpa exige siempre intención de producir el resultado"
+      },
+      {
+        "key": "B",
+        "text": "La culpa implica infracción del deber de cuidado"
+      },
+      {
+        "key": "C",
+        "text": "La culpa exige siempre desconocimiento invencible del tipo"
+      },
+      {
+        "key": "D",
+        "text": "La culpa equivale a una causa de justificación"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "La culpa implica infracción del deber de cuidado. La culpa se relaciona con la falta del cuidado exigible; el dolo, con conocimiento y voluntad.",
+    "hintOrRule": "Compara el deber de cuidado con la voluntad.",
+    "timeSeconds": 20,
+    "basePoints": 1,
+    "prompt": "¿Qué distingue la culpa del dolo en la regulación penal boliviana?"
+  },
+  {
+    "id": "D-04",
+    "title": "Retroactividad en juego",
+    "subject": "Constitucional",
+    "source": "CPE, art. 123",
+    "category": "desafio",
+    "difficulty": "Avanzado",
+    "interactionType": "multiple_choice",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cuando beneficia a la persona imputada"
+      },
+      {
+        "key": "B",
+        "text": "Cuando agrava necesariamente la pena"
+      },
+      {
+        "key": "C",
+        "text": "Cuando la norma posterior es desfavorable al imputado"
+      },
+      {
+        "key": "D",
+        "text": "Cuando una parte pide aplicarla sin fundamento"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "Cuando beneficia a la persona imputada. La Constitución contempla la retroactividad penal favorable.",
+    "hintOrRule": "Compara los efectos favorables y desfavorables.",
+    "timeSeconds": 20,
+    "basePoints": 1,
+    "prompt": "¿En cuál supuesto admite la Constitución boliviana la retroactividad penal?"
+  },
+  {
+    "id": "D-05",
+    "title": "Cuatro conceptos",
+    "subject": "Civil",
+    "source": "CC, libro II, título de usufructo",
+    "category": "desafio",
+    "difficulty": "Intermedio",
+    "interactionType": "multiple_choice",
+    "options": [
+      {
+        "key": "A",
+        "text": "Crédito por alquiler vencido"
+      },
+      {
+        "key": "B",
+        "text": "Crédito por préstamo"
+      },
+      {
+        "key": "C",
+        "text": "Usufructo"
+      },
+      {
+        "key": "D",
+        "text": "Crédito por precio impago"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "Usufructo. El usufructo concede facultades de uso y disfrute sobre una cosa ajena.",
+    "hintOrRule": "Distingue el uso de un bien de exigir una prestación.",
+    "timeSeconds": 20,
+    "basePoints": 1,
+    "prompt": "¿Cuál de estas figuras corresponde a un derecho real y no a un derecho de crédito?"
+  },
+  {
+    "id": "D-06",
+    "title": "Palabra clave",
+    "subject": "Teoría general",
+    "source": "Doctrina: características de la norma jurídica",
+    "category": "desafio",
+    "difficulty": "Intermedio",
+    "interactionType": "multiple_choice",
+    "options": [
+      {
+        "key": "A",
+        "text": "Abstracción"
+      },
+      {
+        "key": "B",
+        "text": "Coercibilidad"
+      },
+      {
+        "key": "C",
+        "text": "Bilateralidad"
+      },
+      {
+        "key": "D",
+        "text": "Generalidad"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "Coercibilidad. La coercibilidad expresa la posibilidad de imponer jurídicamente el cumplimiento.",
+    "hintOrRule": "Piensa en el cumplimiento forzoso.",
+    "timeSeconds": 20,
+    "basePoints": 1,
+    "prompt": "¿Qué término describe la posibilidad de hacer cumplir una norma jurídica mediante la fuerza legítima del Estado?"
+  },
+  {
+    "id": "D-07",
+    "title": "El concepto intruso",
+    "subject": "Civil",
+    "source": "CC, art. 452",
+    "category": "desafio",
+    "difficulty": "Intermedio",
+    "interactionType": "multiple_choice",
+    "options": [
+      {
+        "key": "A",
+        "text": "Causa"
+      },
+      {
+        "key": "B",
+        "text": "Inscripción en el registro en todos los contratos"
+      },
+      {
+        "key": "C",
+        "text": "Objeto"
+      },
+      {
+        "key": "D",
+        "text": "Consentimiento"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "Inscripción en el registro en todos los contratos. La ley enumera consentimiento, objeto, causa y forma cuando es legalmente exigible; no exige inscripción universal.",
+    "hintOrRule": "Distingue requisitos generales de formalidades particulares.",
+    "timeSeconds": 20,
+    "basePoints": 1,
+    "prompt": "¿Cuál de estos conceptos no es un requisito de formación del contrato enumerado por el Código Civil boliviano?"
+  },
+  {
+    "id": "D-08",
+    "title": "El término correcto",
+    "subject": "Procesal civil",
+    "source": "CPC, arts. 130-131",
+    "category": "desafio",
+    "difficulty": "Intermedio",
+    "interactionType": "multiple_choice",
+    "options": [
+      {
+        "key": "A",
+        "text": "Reposición"
+      },
+      {
+        "key": "B",
+        "text": "Contestación negativa"
+      },
+      {
+        "key": "C",
+        "text": "Reconvención"
+      },
+      {
+        "key": "D",
+        "text": "Excepción previa"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "Reconvención. La reconvención introduce una pretensión propia del demandado en el proceso.",
+    "hintOrRule": "No es solo resistir la pretensión contraria.",
+    "timeSeconds": 20,
+    "basePoints": 1,
+    "prompt": "¿Cómo se llama la demanda que el demandado formula contra el actor en el mismo proceso, cuando es admisible?"
+  },
+  {
+    "id": "D-09",
+    "title": "El derecho de preguntar",
+    "subject": "Constitucional",
+    "source": "CPE, art. 24",
+    "category": "desafio",
+    "difficulty": "Intermedio",
+    "interactionType": "multiple_choice",
+    "options": [
+      {
+        "key": "A",
+        "text": "Derecho de petición"
+      },
+      {
+        "key": "B",
+        "text": "Derecho al sufragio"
+      },
+      {
+        "key": "C",
+        "text": "Derecho de asociación"
+      },
+      {
+        "key": "D",
+        "text": "Derecho de circulación"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "Derecho de petición. La petición permite solicitar información o actuación y recibir respuesta conforme a la Constitución.",
+    "hintOrRule": "Identifica la relación entre solicitud y respuesta.",
+    "timeSeconds": 20,
+    "basePoints": 1,
+    "prompt": "¿Qué derecho permite dirigir solicitudes a una autoridad y obtener una respuesta formal y pronta?"
+  },
+  {
+    "id": "D-10",
+    "title": "El error decisivo",
+    "subject": "Penal",
+    "source": "CP, art. 16.1",
+    "category": "desafio",
+    "difficulty": "Avanzado",
+    "interactionType": "multiple_choice",
+    "options": [
+      {
+        "key": "A",
+        "text": "Excluye la responsabilidad penal por ese delito"
+      },
+      {
+        "key": "B",
+        "text": "Determina siempre complicidad"
+      },
+      {
+        "key": "C",
+        "text": "Convierte automáticamente el hecho en tentativa"
+      },
+      {
+        "key": "D",
+        "text": "Aumenta la pena por dolo"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "Excluye la responsabilidad penal por ese delito. El error invencible sobre un elemento del tipo excluye responsabilidad penal por ese delito.",
+    "hintOrRule": "Distingue error sobre el tipo de error sobre la prohibición.",
+    "timeSeconds": 20,
+    "basePoints": 1,
+    "prompt": "¿Qué efecto tiene el error invencible sobre un elemento constitutivo del tipo penal?"
+  },
+  {
+    "id": "D-11",
+    "title": "Dos ramas",
+    "subject": "Teoría general",
+    "source": "CC, libros II y III; doctrina",
+    "category": "desafio",
+    "difficulty": "Intermedio",
+    "interactionType": "multiple_choice",
+    "options": [
+      {
+        "key": "A",
+        "text": "Derecho Civil"
+      },
+      {
+        "key": "B",
+        "text": "Derecho Penal"
+      },
+      {
+        "key": "C",
+        "text": "Derecho Constitucional"
+      },
+      {
+        "key": "D",
+        "text": "Derecho Administrativo"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "Derecho Civil. El Derecho Civil regula, entre otras materias, bienes, obligaciones y relaciones privadas.",
+    "hintOrRule": "Identifica la rama de las relaciones privadas patrimoniales.",
+    "timeSeconds": 20,
+    "basePoints": 1,
+    "prompt": "¿Qué rama regula principalmente las relaciones patrimoniales privadas entre particulares?"
+  },
+  {
+    "id": "D-12",
+    "title": "¿Quién debe qué?",
+    "subject": "Civil",
+    "source": "Doctrina de obligaciones; CC, libro III",
+    "category": "desafio",
+    "difficulty": "Intermedio",
+    "interactionType": "multiple_choice",
+    "options": [
+      {
+        "key": "A",
+        "text": "Deudor"
+      },
+      {
+        "key": "B",
+        "text": "Fiador"
+      },
+      {
+        "key": "C",
+        "text": "Depositario"
+      },
+      {
+        "key": "D",
+        "text": "Acreedor"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "Acreedor. El acreedor es titular del crédito frente al obligado a prestar.",
+    "hintOrRule": "Distingue titular del crédito de sujeto obligado.",
+    "timeSeconds": 20,
+    "basePoints": 1,
+    "prompt": "En una obligación de dar una suma de dinero, ¿cómo se denomina a quien tiene derecho a exigir el pago?"
+  },
+  {
+    "id": "D-13",
+    "title": "El control normativo",
+    "subject": "Constitucional",
+    "source": "CPE, art. 132",
+    "category": "desafio",
+    "difficulty": "Intermedio",
+    "interactionType": "multiple_choice",
+    "options": [
+      {
+        "key": "A",
+        "text": "Acción de inconstitucionalidad"
+      },
+      {
+        "key": "B",
+        "text": "Acción de protección de privacidad"
+      },
+      {
+        "key": "C",
+        "text": "Acción de libertad"
+      },
+      {
+        "key": "D",
+        "text": "Acción de cumplimiento"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "Acción de inconstitucionalidad. La acción de inconstitucionalidad permite cuestionar normas contrarias a la Constitución.",
+    "hintOrRule": "El objeto del cuestionamiento es una norma.",
+    "timeSeconds": 20,
+    "basePoints": 1,
+    "prompt": "¿Qué acción cuestiona la compatibilidad de una norma jurídica con la Constitución, conforme a los mecanismos previstos?"
+  },
+  {
+    "id": "D-14",
+    "title": "Ordena el razonamiento",
+    "subject": "Procesal civil",
+    "source": "CPC, arts. 362-368",
+    "category": "desafio",
+    "difficulty": "Avanzado",
+    "interactionType": "multiple_choice",
+    "options": [
+      {
+        "key": "A",
+        "text": "Audiencia preliminar, sentencia, demanda, contestación"
+      },
+      {
+        "key": "B",
+        "text": "Demanda, contestación, audiencia preliminar, sentencia"
+      },
+      {
+        "key": "C",
+        "text": "Sentencia, demanda, audiencia preliminar, contestación"
+      },
+      {
+        "key": "D",
+        "text": "Contestación, demanda, sentencia, audiencia preliminar"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "Demanda, contestación, audiencia preliminar, sentencia. La demanda inicia el proceso, sigue la respuesta, se desarrollan audiencias y se dicta resolución.",
+    "hintOrRule": "Piensa en qué debe ocurrir antes de que el juez resuelva.",
+    "timeSeconds": 20,
+    "basePoints": 1,
+    "prompt": "En un proceso ordinario civil, ¿qué secuencia general es correcta, sin incluir todas las incidencias posibles?"
+  },
+  {
+    "id": "D-15",
+    "title": "Norma especial",
+    "subject": "Teoría general",
+    "source": "Doctrina: lex specialis derogat legi generali",
+    "category": "desafio",
+    "difficulty": "Intermedio",
+    "interactionType": "multiple_choice",
+    "options": [
+      {
+        "key": "A",
+        "text": "Jerarquía"
+      },
+      {
+        "key": "B",
+        "text": "Especialidad"
+      },
+      {
+        "key": "C",
+        "text": "Presunción de inocencia"
+      },
+      {
+        "key": "D",
+        "text": "Irretroactividad"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "Especialidad. La especialidad ayuda a resolver conflictos entre una regla general y otra específica, si procede.",
+    "hintOrRule": "No hay diferencia de rango entre las normas del ejemplo.",
+    "timeSeconds": 20,
+    "basePoints": 1,
+    "prompt": "Si dos normas de igual rango regulan una situación y una contiene una regulación específica aplicable, ¿qué criterio permite preferirla frente a la general, cuando corresponda?"
+  },
+  {
+    "id": "T-01",
+    "title": "La revisión superior",
+    "subject": "Procesal civil",
+    "source": "CPC, arts. 256-257",
+    "category": "tribunal",
+    "difficulty": "Intermedio",
+    "interactionType": "multiple_choice",
+    "options": [
+      {
+        "key": "A",
+        "text": "Reconvención"
+      },
+      {
+        "key": "B",
+        "text": "Aclaración"
+      },
+      {
+        "key": "C",
+        "text": "Apelación"
+      },
+      {
+        "key": "D",
+        "text": "Reposición"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "Apelación. La apelación permite al superior revisar la resolución impugnada dentro de sus límites legales.",
+    "hintOrRule": "Identifica quién debe revisar la decisión.",
+    "timeSeconds": 20,
+    "basePoints": 1,
+    "prompt": "Una sentencia civil de primera instancia causa agravio a una parte. Si el recurso es procedente, ¿cuál busca que un tribunal superior revise esa decisión?"
+  },
+  {
+    "id": "T-02",
+    "title": "Ante el mismo juez",
+    "subject": "Procesal civil",
+    "source": "CPC, art. 253",
+    "category": "tribunal",
+    "difficulty": "Intermedio",
+    "interactionType": "multiple_choice",
+    "options": [
+      {
+        "key": "A",
+        "text": "Apelación"
+      },
+      {
+        "key": "B",
+        "text": "Reposición"
+      },
+      {
+        "key": "C",
+        "text": "Compulsa"
+      },
+      {
+        "key": "D",
+        "text": "Casación"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "Reposición. La reposición se dirige a la misma autoridad que dictó la resolución impugnada.",
+    "hintOrRule": "No se pretende acudir a un superior.",
+    "timeSeconds": 20,
+    "basePoints": 1,
+    "prompt": "Una parte pide a la autoridad que dictó una providencia que la modifique o deje sin efecto, cuando procede. ¿Qué recurso corresponde?"
+  },
+  {
+    "id": "T-03",
+    "title": "La revisión extraordinaria",
+    "subject": "Procesal civil",
+    "source": "CPC, arts. 270-271",
+    "category": "tribunal",
+    "difficulty": "Avanzado",
+    "interactionType": "multiple_choice",
+    "options": [
+      {
+        "key": "A",
+        "text": "Casación"
+      },
+      {
+        "key": "B",
+        "text": "Conciliación"
+      },
+      {
+        "key": "C",
+        "text": "Reconvención"
+      },
+      {
+        "key": "D",
+        "text": "Reposición"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "Casación. La casación procede en los supuestos legales y puede fundarse en errores de aplicación de la ley.",
+    "hintOrRule": "Distingue control extraordinario de revisión ordinaria.",
+    "timeSeconds": 20,
+    "basePoints": 1,
+    "prompt": "Se impugna un auto de vista recurrible por aplicación indebida de la ley. ¿Qué recurso extraordinario se relaciona con ese control jurídico?"
+  },
+  {
+    "id": "T-04",
+    "title": "El juez equivocado",
+    "subject": "Procesal civil",
+    "source": "CPC, art. 128.I.1",
+    "category": "tribunal",
+    "difficulty": "Intermedio",
+    "interactionType": "multiple_choice",
+    "options": [
+      {
+        "key": "A",
+        "text": "Incompetencia"
+      },
+      {
+        "key": "B",
+        "text": "Litispendencia"
+      },
+      {
+        "key": "C",
+        "text": "Cosa juzgada"
+      },
+      {
+        "key": "D",
+        "text": "Prescripción"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "Incompetencia. La excepción de incompetencia cuestiona la atribución legal de conocer el asunto.",
+    "hintOrRule": "El problema está en la facultad de conocer el litigio.",
+    "timeSeconds": 20,
+    "basePoints": 1,
+    "prompt": "En un proceso civil, el demandado sostiene que la autoridad no tiene competencia por razón de la materia. ¿Qué excepción previa corresponde estudiar?"
+  },
+  {
+    "id": "T-05",
+    "title": "El caso duplicado",
+    "subject": "Procesal civil",
+    "source": "CPC, art. 128.I; doctrina procesal",
+    "category": "tribunal",
+    "difficulty": "Intermedio",
+    "interactionType": "multiple_choice",
+    "options": [
+      {
+        "key": "A",
+        "text": "Conciliación"
+      },
+      {
+        "key": "B",
+        "text": "Incompetencia"
+      },
+      {
+        "key": "C",
+        "text": "Cosa juzgada"
+      },
+      {
+        "key": "D",
+        "text": "Litispendencia"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "Litispendencia. La litispendencia se refiere a la existencia de otro litigio pendiente sobre la misma controversia.",
+    "hintOrRule": "Ninguno de los dos procesos ha concluido.",
+    "timeSeconds": 20,
+    "basePoints": 1,
+    "prompt": "Dos procesos pendientes tienen identidad de sujetos, objeto y causa. ¿Qué excepción previa se vincula a esa duplicidad?"
+  },
+  {
+    "id": "T-06",
+    "title": "El asunto ya decidido",
+    "subject": "Procesal civil",
+    "source": "CPC, art. 128.I; CC, art. 1451",
+    "category": "tribunal",
+    "difficulty": "Intermedio",
+    "interactionType": "multiple_choice",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cosa juzgada"
+      },
+      {
+        "key": "B",
+        "text": "Incompetencia"
+      },
+      {
+        "key": "C",
+        "text": "Falta de legitimación"
+      },
+      {
+        "key": "D",
+        "text": "Litispendencia"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "Cosa juzgada. La cosa juzgada impide reabrir la controversia ya decidida en los términos legales.",
+    "hintOrRule": "A diferencia de la litispendencia, existe decisión firme.",
+    "timeSeconds": 20,
+    "basePoints": 1,
+    "prompt": "Un litigio pretende reabrir una controversia idéntica decidida por sentencia firme con autoridad de cosa juzgada. ¿Qué excepción corresponde analizar?"
+  },
+  {
+    "id": "T-07",
+    "title": "¿A quién le toca probar?",
+    "subject": "Procesal civil",
+    "source": "CPC, art. 136.I",
+    "category": "tribunal",
+    "difficulty": "Intermedio",
+    "interactionType": "multiple_choice",
+    "options": [
+      {
+        "key": "A",
+        "text": "La parte que reclama el derecho"
+      },
+      {
+        "key": "B",
+        "text": "La parte demandada en todos los casos"
+      },
+      {
+        "key": "C",
+        "text": "El juez en sustitución de las partes"
+      },
+      {
+        "key": "D",
+        "text": "El secretario judicial"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "La parte que reclama el derecho. La parte que pretende el derecho tiene la carga de probar sus hechos constitutivos.",
+    "hintOrRule": "Distingue hechos constitutivos de hechos extintivos.",
+    "timeSeconds": 20,
+    "basePoints": 1,
+    "prompt": "En un proceso civil, una persona reclama el pago de una deuda negada por la contraparte. ¿Quién debe probar los hechos constitutivos de esa pretensión, como regla general?"
+  },
+  {
+    "id": "T-08",
+    "title": "La prueba del pago",
+    "subject": "Procesal civil",
+    "source": "CPC, art. 136.II",
+    "category": "tribunal",
+    "difficulty": "Avanzado",
+    "interactionType": "multiple_choice",
+    "options": [
+      {
+        "key": "A",
+        "text": "El demandado que alega el pago"
+      },
+      {
+        "key": "B",
+        "text": "El juez como único responsable de probarlo"
+      },
+      {
+        "key": "C",
+        "text": "El secretario judicial"
+      },
+      {
+        "key": "D",
+        "text": "El demandante que reclama el derecho"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "El demandado que alega el pago. El pago constituye un hecho extintivo, cuya prueba corresponde a quien lo alega.",
+    "hintOrRule": "Identifica quién afirma la extinción de la obligación.",
+    "timeSeconds": 20,
+    "basePoints": 1,
+    "prompt": "El demandado admite la existencia de una deuda, pero alega que ya la pagó. Como regla general, ¿quién debe probar ese pago?"
+  },
+  {
+    "id": "T-09",
+    "title": "Todas las pruebas",
+    "subject": "Procesal civil",
+    "source": "CPC, art. 145",
+    "category": "tribunal",
+    "difficulty": "Intermedio",
+    "interactionType": "multiple_choice",
+    "options": [
+      {
+        "key": "A",
+        "text": "Aceptar todos los testimonios como verdaderos"
+      },
+      {
+        "key": "B",
+        "text": "Delegar la valoración en las partes"
+      },
+      {
+        "key": "C",
+        "text": "Elegir una prueba sin justificar su preferencia"
+      },
+      {
+        "key": "D",
+        "text": "Considerar integralmente las pruebas y fundamentar su valoración"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "Considerar integralmente las pruebas y fundamentar su valoración. La autoridad debe considerar las pruebas producidas y explicar cómo formó su convicción.",
+    "hintOrRule": "La valoración requiere justificación.",
+    "timeSeconds": 20,
+    "basePoints": 1,
+    "prompt": "Una sentencia civil omite valorar una prueba relevante sin explicar por qué. ¿Qué deber de valoración debe respetar la autoridad judicial?"
+  },
+  {
+    "id": "T-10",
+    "title": "El derecho a defenderse",
+    "subject": "Constitucional",
+    "source": "CPE, arts. 115.II y 119.II",
+    "category": "tribunal",
+    "difficulty": "Intermedio",
+    "interactionType": "multiple_choice",
+    "options": [
+      {
+        "key": "A",
+        "text": "Derecho de asociación"
+      },
+      {
+        "key": "B",
+        "text": "Derecho de propiedad"
+      },
+      {
+        "key": "C",
+        "text": "Derecho a la defensa y debido proceso"
+      },
+      {
+        "key": "D",
+        "text": "Libertad de circulación"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "Derecho a la defensa y debido proceso. El debido proceso protege la defensa efectiva y la posibilidad de intervenir en el procedimiento.",
+    "hintOrRule": "Identifica la garantía de participación procesal.",
+    "timeSeconds": 20,
+    "basePoints": 1,
+    "prompt": "Una parte no recibe oportunidad de conocer ni controvertir las alegaciones decisivas en su contra. ¿Qué garantía se compromete directamente?"
+  },
+  {
+    "id": "T-11",
+    "title": "El acuerdo posible",
+    "subject": "Procesal civil",
+    "source": "CPC, disposiciones sobre conciliación, arts. 234 y ss.",
+    "category": "tribunal",
+    "difficulty": "Intermedio",
+    "interactionType": "multiple_choice",
+    "options": [
+      {
+        "key": "A",
+        "text": "Reconvención"
+      },
+      {
+        "key": "B",
+        "text": "Conciliación"
+      },
+      {
+        "key": "C",
+        "text": "Casación"
+      },
+      {
+        "key": "D",
+        "text": "Compulsa"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "Conciliación. La conciliación busca solucionar el conflicto mediante acuerdo de las partes.",
+    "hintOrRule": "La solución proviene del acuerdo, no de una imposición judicial.",
+    "timeSeconds": 20,
+    "basePoints": 1,
+    "prompt": "Las partes ponen fin a su controversia mediante un acuerdo voluntario con intervención de un conciliador, en materia disponible. ¿Qué mecanismo utilizan?"
+  },
+  {
+    "id": "T-12",
+    "title": "El juez imparcial",
+    "subject": "Constitucional",
+    "source": "CPE, art. 120.I; CPC, arts. 347 y ss.",
+    "category": "tribunal",
+    "difficulty": "Intermedio",
+    "interactionType": "multiple_choice",
+    "options": [
+      {
+        "key": "A",
+        "text": "Compulsa"
+      },
+      {
+        "key": "B",
+        "text": "Reposición"
+      },
+      {
+        "key": "C",
+        "text": "Recusación"
+      },
+      {
+        "key": "D",
+        "text": "Reconvención"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "Recusación. La recusación permite solicitar el apartamiento de la autoridad por una causal prevista legalmente.",
+    "hintOrRule": "No se cuestiona una sentencia, sino la imparcialidad de quien juzga.",
+    "timeSeconds": 20,
+    "basePoints": 1,
+    "prompt": "Una parte advierte una causal legal que pone en duda la imparcialidad del juez y solicita su apartamiento. ¿Qué mecanismo procesal corresponde estudiar?"
+  },
+  {
+    "id": "T-13",
+    "title": "El primer escrito",
+    "subject": "Procesal civil",
+    "source": "CPC, art. 110",
+    "category": "tribunal",
+    "difficulty": "Intermedio",
+    "interactionType": "multiple_choice",
+    "options": [
+      {
+        "key": "A",
+        "text": "Auto de vista"
+      },
+      {
+        "key": "B",
+        "text": "Demanda"
+      },
+      {
+        "key": "C",
+        "text": "Sentencia"
+      },
+      {
+        "key": "D",
+        "text": "Contestación"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "Demanda. La demanda formula la pretensión y debe satisfacer los requisitos establecidos por el Código.",
+    "hintOrRule": "Busca el acto de postulación de la parte actora.",
+    "timeSeconds": 20,
+    "basePoints": 1,
+    "prompt": "¿Qué acto procesal contiene la pretensión de la parte actora, los hechos y la petición concreta que inicia ordinariamente un proceso civil contencioso?"
+  },
+  {
+    "id": "T-14",
+    "title": "Recurso en espera",
+    "subject": "Procesal civil",
+    "source": "CPC, art. 259.3",
+    "category": "tribunal",
+    "difficulty": "Avanzado",
+    "interactionType": "multiple_choice",
+    "options": [
+      {
+        "key": "A",
+        "text": "Se anuncia y se reserva su interposición y fundamentación para la eventual apelación de la sentencia"
+      },
+      {
+        "key": "B",
+        "text": "Obliga a ejecutar de inmediato la decisión por el superior"
+      },
+      {
+        "key": "C",
+        "text": "Suspende siempre de inmediato todo el proceso"
+      },
+      {
+        "key": "D",
+        "text": "Sustituye automáticamente a la casación"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "Se anuncia y se reserva su interposición y fundamentación para la eventual apelación de la sentencia. El recurso se anuncia sin suspender el proceso y se interpone y fundamenta con la eventual apelación de la sentencia.",
+    "hintOrRule": "Piensa en el significado procesal de diferir.",
+    "timeSeconds": 20,
+    "basePoints": 1,
+    "prompt": "Se concede una apelación en efecto diferido. ¿Cuál es su característica general?"
+  },
+  {
+    "id": "T-15",
+    "title": "Razones de la decisión",
+    "subject": "Constitucional",
+    "source": "CPE, art. 115.II; CPC, art. 213.II.3",
+    "category": "tribunal",
+    "difficulty": "Intermedio",
+    "interactionType": "multiple_choice",
+    "options": [
+      {
+        "key": "A",
+        "text": "Autonomía de la voluntad"
+      },
+      {
+        "key": "B",
+        "text": "Publicidad de los contratos privados"
+      },
+      {
+        "key": "C",
+        "text": "Principio de oportunidad penal"
+      },
+      {
+        "key": "D",
+        "text": "Motivación y fundamentación de las resoluciones"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "Motivación y fundamentación de las resoluciones. La motivación permite conocer y controlar las razones jurídicas y fácticas de la decisión.",
+    "hintOrRule": "Distingue decisión de las razones que la justifican.",
+    "timeSeconds": 20,
+    "basePoints": 1,
+    "prompt": "Una autoridad judicial dicta una decisión sin explicar sus fundamentos relevantes. ¿Qué exigencia del debido proceso se relaciona con este defecto?"
+  }
+]

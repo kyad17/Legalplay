@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#142840">
+  <meta name="description" content="LegalPlay: aprende Derecho boliviano con preguntas, estrategia y partidas con amigos.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="LegalPlay">
+  <link rel="manifest" href="/app.webmanifest">
+  <link rel="icon" href="/images/legalplay-icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/images/legalplay-icon-192.png">
+  <title>LegalPlay · El camino de la justicia</title>
+  <link rel="stylesheet" href="/styles.css?v=pwa-1">
+</head>
+<body class="auth-required">
+  <header class="top"><a class="brand" href="/"><span class="brand-mark">⚖</span><span><b>LEGALPLAY</b><small>EL CAMINO DE LA JUSTICIA</small></span></a><button class="settings-button" id="settingsButton" aria-label="Abrir configuración de sonido" title="Configuración"><span aria-hidden="true">⚙</span></button></header>
+  <main id="app">
+    <nav class="home-tabs" aria-label="Secciones principales">
+      <button class="home-tab home-tab-play selected" data-home-tab="play" aria-current="page"><span>⚖</span><small>Jugar</small></button>
+      <button class="home-tab" data-home-tab="history"><span>▤</span><small>Historial</small></button>
+      <button class="home-tab" data-home-tab="characters"><span>♙</span><small>Personajes</small></button>
+      <button class="home-tab" data-home-tab="guide"><span>✦</span><small>Guía</small></button>
+      <button class="home-tab" data-home-tab="account"><span>◎</span><small>Cuenta</small></button>
+    </nav>
+    <div class="home-pages">
+      <section class="home-view active" data-home-panel="play">
+        <section class="hero panel">
+          <p class="eyebrow">DERECHO · ESTRATEGIA · ARGUMENTACIÓN</p>
+          <h1>No basta con conocer el Derecho,<br><em>debes saber cómo utilizarlo.</em></h1>
+          <p class="muted">Elige un modo, reúne a los jugadores y comienza una partida.</p>
+          <div class="mode-grid" id="modeGrid"></div>
+          <div class="start-actions"><button class="button primary" id="createLocal">Jugar en este dispositivo</button><button class="button gold" id="createOnline">Crear sala en línea</button></div>
+          <div class="join-row"><label>Código de sala<input id="roomCode" maxlength="6" placeholder="Ej. A4B7XZ" autocomplete="off"></label><button class="button secondary" id="joinOnline">Unirme a una sala</button></div>
+          <p class="small muted">60 tarjetas de opción múltiple · 20 segundos por respuesta · Derecho boliviano · 2–6 participantes</p>
+        </section>
+      </section>
+      <section class="home-view" data-home-panel="history"><div id="historyLibrary"></div></section>
+      <section class="home-view" data-home-panel="characters"><div class="character-library panel"><p class="eyebrow">CONOCE A LOS PERSONAJES</p><h1>Personajes de LegalPlay</h1><p class="muted">Consulta su pensamiento y trayectoria. La elección se hace en la sala cuando todos estén listos.</p><div class="character-showcase" id="characterShowcase"></div></div></section>
+      <section class="home-view" data-home-panel="guide"><div class="character-library panel home-guide"><p class="eyebrow">GUÍA RÁPIDA</p><h1>Cómo jugar LegalPlay</h1><p class="muted">Reúne a los participantes, avanza por el tablero y resuelve preguntas de Derecho boliviano.</p><div class="guide-facts"><div><small>1 · PREPAREN LA SALA</small><b>Jueguen en el mismo dispositivo o creen una sala en línea.</b></div><div><small>2 · AVANCEN</small><b>Lancen el dado y respondan la tarjeta de la casilla.</b></div><div><small>3 · USEN COMODINES</small><b>Cada jugador puede tener hasta 2 comodines para usar ayudas.</b></div><div><small>4 · GANEN</small><b>Sumen puntos hasta alcanzar la meta del modo.</b></div></div><h2>Tipos de tarjetas</h2><div class="card-type-list" id="homeCardTypes"></div></div></section>
+      <section class="home-view" data-home-panel="account"><div id="accountPanel"></div></section>
+    </div>
+    <div id="characterModal" class="character-modal" aria-hidden="true"></div>
+  </main>
+  <section id="loginGate" class="login-gate" aria-label="Acceso a LegalPlay">
+    <div id="loginGateContent" class="login-gate-content"><span class="gate-mark">⚖</span><p class="eyebrow">LEGALPLAY · BOLIVIA</p><h1>Verificando tu cuenta</h1><p class="muted">Un momento, estamos comprobando tu sesión.</p></div>
+  </section>
+  <div id="toast" class="toast" role="status"></div>
+  <div id="cardModal" class="modal" aria-hidden="true"></div>
+  <div id="soundSettingsModal" class="sound-settings-modal" aria-hidden="true"></div>
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/supabase-config.js"></script>
+  <script src="/app.js?v=pwa-1" type="module"></script>
+</body>
+</html>
