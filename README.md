@@ -23,7 +23,11 @@ Luego abrir <http://localhost:3002>.
 
 LegalPlay incluye manifiesto, iconos y un service worker para instalarse como una aplicación web (PWA) desde un navegador compatible. En Android, abre la URL HTTPS en Chrome y usa **Instalar aplicación** o **Añadir a pantalla de inicio**. En iPhone, abre la URL en Safari y usa **Compartir → Añadir a pantalla de inicio**. Durante el desarrollo, `localhost` también permite probar la instalación; para otros dispositivos se necesita publicar por HTTPS. Las partidas, el login y la sincronización online necesitan conexión y el servidor activo.
 
-La APK de Android se preparará después de completar el proyecto, empaquetando esta aplicación web con Capacitor y definiendo el flujo de inicio de sesión/redirección para Android.
+La APK de prueba se empaqueta con Capacitor y carga la versión HTTPS de LegalPlay publicada en Render.
+
+### APK de prueba para Android
+
+El repositorio incluye un flujo de GitHub Actions que compila una APK de depuración al subir cambios Android a `main`. En GitHub, abre **Actions → Build Android APK**, entra al último proceso exitoso y descarga el artefacto **LegalPlay-APK**. Esta APK abre la versión HTTPS publicada en Render dentro de la app; necesita conexión a Internet y el servicio Render activo. Los cambios de la web se actualizan en Render sin reinstalarla. Es una compilación de prueba; una versión para distribuir en Google Play requiere firma de lanzamiento y una configuración de publicación.
 
 ## Probar online en la misma red Wi-Fi
 

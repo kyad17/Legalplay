@@ -1,0 +1,9 @@
+{
+  "appId": "bo.legalplay.app",
+  "appName": "LegalPlay",
+  "webDir": "public",
+  "server": {
+    "url": "https://legalplay-f7g2.onrender.com",
+    "cleartext": false
+  }
+}
