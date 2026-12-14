@@ -92,7 +92,7 @@ function log(room,entry){room.log.push({at:new Date().toISOString(),...entry});}
 function nextPlayer(room){
  room.turn=(room.turn+1)%room.players.length;
  if(room.turn===0)room.round++;
- if(room.round>8){finish(room);return;}
+
  room.phase='ready';room.deadline=null;room.moveDeadline=null;room.currentCard=null;room.roll=null;room.answers={};room.votes={};room.actorId=null;room.hintRevealed=false;room.hiddenOptions=[];room.secondChance=false;room.usedWildcards=[];room.durationSeconds=0;emit(room);
 }
 function finish(room){room.status='finished';room.phase='finished';room.deadline=null;room.winner=[...room.players].sort((a,b)=>b.score-a.score)[0]?.id;log(room,{type:'game_finished',winnerId:room.winner,round:room.round});emit(room);}
